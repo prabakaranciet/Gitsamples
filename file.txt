@@ -6,3 +6,4 @@ updating this for the stash check
 this is to test the master
 
 this is to test the merge conflict in master branch
+this is to test the merge conflict in b2
