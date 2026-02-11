@@ -4,3 +4,5 @@ this is a edited file
 updating this for the stash check
 
 this is to test the master
+
+this is to test the merge conflict in master branch
